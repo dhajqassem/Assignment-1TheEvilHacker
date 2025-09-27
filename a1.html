@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Mike Tyson's Personal Webpage - Boxing Champion</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+  </head>
+  <body>
+    <div id="container">
+      <div id="header"></div>
+      <div id="nav_bar"></div>
+      <div id="main_content">
+        <div class="subcontent"></div>
+        <div class="subcontent"></div>
+        <div class="subcontent"></div>
+        <div id="advertisements"></div>
+      </div>
+    </div> <!-- End of container -->
+  </body>
+</html>
+/* CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#container {
+  width: 950px;
+  background-color: silver;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+/* Header full width */
+#header {
+  height: 150px;
+  background-color: blue;
+  margin-bottom: 10px;
+}
+
+/* Layout: nav left, main content right */
+#nav_bar {
+  height: 300px;
+  width: 180px;
+  background-color: red;
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 10px;
+}
+
+#main_content {
+  height: 360px;
+  width: 725px;
+  background-color: yellow;
+  display: inline-block;
+  vertical-align: top;
+  padding: 10px;
+}
+
+/* Purple boxes inside main_content */
+.subcontent {
+  height: 200px;
+  width: 200px;
+  background-color: purple;
+  display: inline-block;
+  margin: 5px;
+}
+
+/* Pink advertisement strip under purple boxes */
+#advertisements {
+  height: 90px;
+  width: 670px;
+  background-color: pink;
+  margin: 10px auto 0 auto;
+}
